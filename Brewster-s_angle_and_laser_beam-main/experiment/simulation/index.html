@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REC Banda Virtual Lab — Brewster's Angle &amp; Laser Beam</title>
+    <link rel="stylesheet" href="./css/main.css?v=1">
+</head>
+<body>
+
+<header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+    <div class="logo">
+        <span>&#9879;</span> REC Banda Virtual Lab
+        <small>Optics &amp; Laser Physics Laboratory</small>
+    </div>
+</header>
+
+<div class="breadcrumb">
+    Physical Sciences &rsaquo; Optics &amp; Photonics &rsaquo; Brewster's Angle &amp; Laser Beam Virtual Experiment
+</div>
+
+<div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+        <h3>Experiment Menu</h3>
+        <a href="#aim">Aim</a>
+        <a href="#theory">Theory</a>
+        <a href="#pretest">Pretest</a>
+        <a href="#procedure">Procedure</a>
+        <a href="#simulation">Simulation</a>
+        <a href="#posttest">Posttest</a>
+        <a href="#references">References</a>
+        <a href="#feedback">Feedback</a>
+    </aside>
+
+    <main class="content">
+
+        <h1>Brewster's Angle and Laser Beam Polarization Analysis</h1>
+
+        <section id="aim">
+            <h2>Aim</h2>
+
+            <div class="info-box">
+                <p>
+                    To study how a <strong>collimated laser beam</strong> becomes
+                    <strong>completely plane-polarized by reflection</strong> at a transparent
+                    dielectric surface, and to determine <strong>Brewster's Angle (&theta;<sub>B</sub>)</strong>
+                    for different optical materials.
+                </p>
+                <p>
+                    At Brewster's angle, the <strong>p-polarized</strong> (parallel) component of
+                    reflection vanishes completely and the reflected and refracted rays form an
+                    exact <strong>90&deg; angle</strong>.
+                </p>
+            </div>
+
+            <h3>What You Will Explore</h3>
+            <div class="card-grid">
+                <div class="feature-card">
+                    <h4>1. Live Laser Bench</h4>
+                    <p>Rotate the laser beam from 0&deg; to 89&deg; and watch reflection, refraction, and polarization symbols update live.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>2. Brewster Extinction</h4>
+                    <p>Switch to p-polarized laser light and observe the reflected ray disappear completely at &theta;<sub>B</sub>.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>3. Fresnel Reflectance</h4>
+                    <p>Measure R<sub>p</sub>, R<sub>s</sub>, Reflected Power (mW), Refracted Angle (&theta;<sub>t</sub>), and Degree of Polarization.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>4. 2D/3D Graphs &amp; CSV</h4>
+                    <p>Inspect 2D curves and rotatable 3D surfaces across refractive indices, then export your table as CSV.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="theory">
+            <h2>Theory</h2>
+
+            <div class="theory-block">
+                <h3>1. What is Brewster's Angle?</h3>
+                <p>
+                    When light travels from air (refractive index <em>n<sub>1</sub></em> &approx; 1.000) into a
+                    transparent dielectric such as glass or water (<em>n<sub>2</sub></em> &gt; <em>n<sub>1</sub></em>),
+                    part of the beam reflects and part refracts into the medium. Sir David Brewster discovered that
+                    at a unique angle of incidence &mdash; <strong>Brewster's Angle (&theta;<sub>B</sub>)</strong> &mdash;
+                    the reflected light becomes <strong>100% s-polarized</strong> (electric field perpendicular to the
+                    plane of incidence), while the <strong>p-polarized</strong> component transmits completely with zero reflection.
+                </p>
+            </div>
+
+            <div class="theory-block">
+                <h3>2. Physical Mechanism (4 Simple Steps)</h3>
+                <div class="card-grid">
+                    <div class="step-card">
+                        <span class="step-badge">1</span>
+                        <div>
+                            <h4>Laser Incidence</h4>
+                            <p>A collimated monochromatic laser strikes the dielectric surface at angle &theta;<sub>i</sub>.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-badge">2</span>
+                        <div>
+                            <h4>Dipole Oscillation</h4>
+                            <p>The refracted wave drives bound electrons in the dielectric to oscillate as tiny dipoles.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-badge">3</span>
+                        <div>
+                            <h4>90&deg; Orthogonality</h4>
+                            <p>At &theta;<sub>i</sub> = &theta;<sub>B</sub>, the reflected direction is 90&deg; to the refracted ray (&theta;<sub>B</sub> + &theta;<sub>t</sub> = 90&deg;).</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-badge">4</span>
+                        <div>
+                            <h4>Zero p-Reflection</h4>
+                            <p>Dipoles cannot radiate along their own oscillation axis, so p-polarized reflection drops to zero (R<sub>p</sub> = 0).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="theory-block">
+                <h3>3. Main Experimental Components</h3>
+                <div class="card-grid">
+                    <div class="feature-card">
+                        <h4>Laser Source (632.8 / 532 / 405 nm)</h4>
+                        <p>Provides a narrow, coherent, high-intensity beam ideal for precise angular measurements.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Linear Polarizer</h4>
+                        <p>Selects p-polarized (TM), s-polarized (TE), unpolarized, or custom-angle laser input.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Dielectric Slab &amp; Goniometer</h4>
+                        <p>Rotates the dielectric interface smoothly to vary incidence angle &theta;<sub>i</sub> from 0&deg; to 89&deg;.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Optical Photodetector</h4>
+                        <p>Tracks reflected laser intensity to pinpoint the exact Brewster extinction minimum.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="theory-block">
+                <h3>4. Key Parameters</h3>
+                <table class="param-table">
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Symbol</th>
+                            <th>Unit</th>
+                            <th>Physical Meaning</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Incident Medium Index</td>
+                            <td>n<sub>1</sub></td>
+                            <td>Dimensionless</td>
+                            <td>Refractive index of air (1.000)</td>
+                        </tr>
+                        <tr>
+                            <td>Dielectric Refractive Index</td>
+                            <td>n<sub>2</sub></td>
+                            <td>Dimensionless</td>
+                            <td>Optical density of target medium (1.20 &ndash; 2.50)</td>
+                        </tr>
+                        <tr>
+                            <td>Angle of Incidence</td>
+                            <td>&theta;<sub>i</sub></td>
+                            <td>Degrees (&deg;)</td>
+                            <td>Angle between incident beam and surface normal</td>
+                        </tr>
+                        <tr>
+                            <td>Angle of Refraction</td>
+                            <td>&theta;<sub>t</sub></td>
+                            <td>Degrees (&deg;)</td>
+                            <td>Transmitted angle governed by Snell's Law</td>
+                        </tr>
+                        <tr>
+                            <td>Brewster's Angle</td>
+                            <td>&theta;<sub>B</sub></td>
+                            <td>Degrees (&deg;)</td>
+                            <td>Polarizing angle where R<sub>p</sub> = 0 and &theta;<sub>B</sub> + &theta;<sub>t</sub> = 90&deg;</td>
+                        </tr>
+                        <tr>
+                            <td>p- &amp; s-Reflectance</td>
+                            <td>R<sub>p</sub>, R<sub>s</sub></td>
+                            <td>% (or 0&ndash;1)</td>
+                            <td>Fraction of parallel / perpendicular intensity reflected</td>
+                        </tr>
+                        <tr>
+                            <td>Degree of Polarization</td>
+                            <td>P<sub>refl</sub></td>
+                            <td>%</td>
+                            <td>Polarization purity of reflected unpolarized light</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="theory-block">
+                <h3>5. Formulas at a Glance</h3>
+                <div class="formula-grid">
+                    <div class="formula">
+                        Brewster's Law: tan(&theta;<sub>B</sub>) = n<sub>2</sub> / n<sub>1</sub>
+                    </div>
+                    <div class="formula">
+                        Snell's Law: n<sub>1</sub> sin(&theta;<sub>i</sub>) = n<sub>2</sub> sin(&theta;<sub>t</sub>)
+                    </div>
+                    <div class="formula">
+                        Orthogonality at &theta;<sub>B</sub>: &theta;<sub>B</sub> + &theta;<sub>t</sub> = 90&deg;
+                    </div>
+                    <div class="formula">
+                        R<sub>s</sub> = [(n<sub>1</sub>cos&theta;<sub>i</sub> &minus; n<sub>2</sub>cos&theta;<sub>t</sub>) / (n<sub>1</sub>cos&theta;<sub>i</sub> + n<sub>2</sub>cos&theta;<sub>t</sub>)]<sup>2</sup>
+                    </div>
+                    <div class="formula">
+                        R<sub>p</sub> = [(n<sub>2</sub>cos&theta;<sub>i</sub> &minus; n<sub>1</sub>cos&theta;<sub>t</sub>) / (n<sub>2</sub>cos&theta;<sub>i</sub> + n<sub>1</sub>cos&theta;<sub>t</sub>)]<sup>2</sup>
+                    </div>
+                    <div class="formula">
+                        Degree of Polarization: P = |R<sub>s</sub> &minus; R<sub>p</sub>| / (R<sub>s</sub> + R<sub>p</sub>) &times; 100%
+                    </div>
+                </div>
+            </div>
+
+            <div class="theory-block">
+                <h3>6. Experimental Block Diagram</h3>
+                <div class="optical-diagram">
+                    <div class="diagram-box">
+                        <strong>Laser Source</strong>
+                        <span>632.8 / 532 / 405 nm</span>
+                    </div>
+                    <div class="arrow">&rarr;</div>
+                    <div class="diagram-box">
+                        <strong>Linear Polarizer</strong>
+                        <span>p / s / Unpolarized</span>
+                    </div>
+                    <div class="arrow">&rarr;</div>
+                    <div class="diagram-box medium">
+                        <strong>Dielectric Surface</strong>
+                        <span>Goniometer (&theta;<sub>i</sub>)</span>
+                    </div>
+                    <div class="arrow">&rarr;</div>
+                    <div class="diagram-box">
+                        <strong>Photodetector</strong>
+                        <span>Reflected Power (mW)</span>
+                    </div>
+                    <div class="pump-line">
+                        &darr; Refracted Beam (&theta;<sub>t</sub>) enters dielectric medium (n<sub>2</sub>)
+                    </div>
+                </div>
+                <p class="diagram-note">
+                    At &theta;<sub>i</sub> = &theta;<sub>B</sub>, reflected and refracted rays are 90&deg; apart and p-polarized reflection vanishes.
+                </p>
+            </div>
+
+            <div class="theory-block">
+                <h3>7. Common Materials &amp; Real-World Applications</h3>
+                <div class="card-grid">
+                    <div class="feature-card">
+                        <h4>Reference &theta;<sub>B</sub> Values (in Air)</h4>
+                        <p>Water (1.333): 53.12&deg; &middot; Fused Silica (1.458): 55.56&deg; &middot; Crown Glass (1.515): 56.57&deg; &middot; Diamond (2.417): 67.52&deg;.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Gas Laser Brewster Windows</h4>
+                        <p>He-Ne laser tubes use end windows angled at &theta;<sub>B</sub> to achieve lossless transmission for p-polarized output.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Glare Reduction &amp; Refractometry</h4>
+                        <p>Polarized sunglasses block horizontally (s-) polarized road/water glare; measuring &theta;<sub>B</sub> reveals refractive index.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pretest">
+            <h2>Pretest</h2>
+            <p class="section-lead">
+                Quick check before you begin: <strong>12 questions</strong> per attempt.
+                A fresh question set loads automatically every time you submit.
+            </p>
+
+            <div class="quiz-meta" id="pretestMeta"></div>
+            <div id="pretestResult" class="quiz-summary" aria-live="polite"></div>
+            <div id="pretestQuestions"></div>
+
+            <div class="quiz-actions">
+                <button type="button" onclick="checkQuiz('pretest')">Submit Pretest</button>
+                <button type="button" class="reset" onclick="renderQuiz('pretest')">Load New Questions</button>
+            </div>
+        </section>
+
+        <section id="procedure">
+            <h2>Procedure</h2>
+            <p class="section-lead">
+                Follow these 8 simple steps to perform the virtual Brewster's Angle experiment and analyze your results.
+            </p>
+
+            <div class="card-grid">
+                <div class="step-card">
+                    <span class="step-badge">1</span>
+                    <div>
+                        <h4>Open Simulation</h4>
+                        <p>Select <strong>Simulation</strong> from the Experiment Menu on the left.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">2</span>
+                    <div>
+                        <h4>Pick Dielectric Medium</h4>
+                        <p>Choose Water, Fused Silica, Crown Glass, Flint Glass, Diamond, or Custom n<sub>2</sub>.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">3</span>
+                    <div>
+                        <h4>Set Input Polarization</h4>
+                        <p>Start with <strong>p-Polarized (TM)</strong> to observe reflection extinction at &theta;<sub>B</sub>.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">4</span>
+                    <div>
+                        <h4>Configure Laser Beam</h4>
+                        <p>Choose laser wavelength (632.8, 532, or 405 nm) and incident power (1&ndash;20 mW).</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">5</span>
+                    <div>
+                        <h4>Sweep Incidence Angle</h4>
+                        <p>Slide &theta;<sub>i</sub> from 0&deg; to 89&deg; and watch the live optical bench rays rotate.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">6</span>
+                    <div>
+                        <h4>Find Brewster's Angle</h4>
+                        <p>Locate where R<sub>p</sub> drops to 0.00% and verify that &theta;<sub>i</sub> + &theta;<sub>t</sub> = 90.00&deg;.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">7</span>
+                    <div>
+                        <h4>Inspect 2D / 3D Graphs</h4>
+                        <p>Compare Fresnel reflectance curves and rotate the 3D surface across refractive indices.</p>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <span class="step-badge">8</span>
+                    <div>
+                        <h4>Log &amp; Export CSV</h4>
+                        <p>Click <strong>Run Simulation</strong> at multiple angles/materials and download your CSV table.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulation">
+            <h2>Brewster's Angle &amp; Laser Beam Simulation</h2>
+            <p class="section-lead">
+                Adjust the laser and dielectric parameters below, watch the live optical bench respond in real time, and click <strong>Run Simulation</strong> to record readings.
+            </p>
+
+            <h3>1. 3D VR Laser Optical Bench</h3>
+            <div class="bench-container">
+                <div class="bench-header">
+                    <span id="brewsterStatusBadge" class="brewster-badge">Adjust &theta;<sub>i</sub> to locate Brewster's Angle (&theta;<sub>B</sub>)</span>
+                    <span id="rayAngleReadout" class="ray-angle-chip">&theta;<sub>i</sub> + &theta;<sub>t</sub> = --</span>
+                </div>
+                <div class="vr-toolbar">
+                    <div class="vr-group" role="group" aria-label="3D VR camera presets">
+                        <span class="vr-label">VR Camera:</span>
+                        <button type="button" class="vr-btn active" data-preset="vr" onclick="setBenchPreset('vr', this)">VR 3D</button>
+                        <button type="button" class="vr-btn" data-preset="side" onclick="setBenchPreset('side', this)">Side Plane</button>
+                        <button type="button" class="vr-btn" data-preset="top" onclick="setBenchPreset('top', this)">Top Goniometer</button>
+                        <button type="button" class="vr-btn" data-preset="dipole" onclick="setBenchPreset('dipole', this)">Dipole Zoom</button>
+                    </div>
+                    <div class="vr-group">
+                        <button type="button" id="toggleWavesBtn" class="vr-btn active" onclick="toggleBenchWaves()">E-Field Waves: ON</button>
+                        <button type="button" id="toggleSweepBtn" class="vr-btn" onclick="toggleAutoSweep()">Auto-Sweep &theta;<sub>i</sub></button>
+                        <button type="button" class="vr-btn" onclick="zoomBench(0.15)" title="Zoom In">+</button>
+                        <button type="button" class="vr-btn" onclick="zoomBench(-0.15)" title="Zoom Out">&minus;</button>
+                    </div>
+                </div>
+                <canvas id="opticalBench" width="880" height="470"></canvas>
+                <div class="bench-legend">
+                    <span class="legend-pill"><i class="dot-incident"></i> Incident Beam</span>
+                    <span class="legend-pill"><i class="dot-reflected"></i> Reflected Beam (opacity &propto; R<sub>eff</sub>)</span>
+                    <span class="legend-pill"><i class="dot-refracted"></i> Refracted Beam (&lambda;/n<sub>2</sub>)</span>
+                    <span class="legend-pill"><strong>&harr;</strong> p-Wave (in-plane) &nbsp;|&nbsp; <strong>&odot;</strong> s-Wave (out-of-plane)</span>
+                    <span class="legend-pill vr-hint">Drag canvas to orbit 360&deg; &middot; Scroll to zoom</span>
+                </div>
+            </div>
+
+            <h3>2. Simulation Parameters</h3>
+            <div class="simulator">
+                <div class="simulator-grid">
+                    <div class="control">
+                        <label for="materialSelect">Dielectric Medium (n<sub>2</sub>)</label>
+                        <select id="materialSelect">
+                            <option value="1.333">Water (n = 1.333)</option>
+                            <option value="1.458">Fused Silica / Quartz (n = 1.458)</option>
+                            <option value="1.515" selected>Crown Glass BK7 (n = 1.515)</option>
+                            <option value="1.620">Dense Flint Glass (n = 1.620)</option>
+                            <option value="2.417">Diamond (n = 2.417)</option>
+                            <option value="custom">Custom Refractive Index</option>
+                        </select>
+                        <span id="materialNote">Air (n<sub>1</sub> = 1.000) &rarr; Crown Glass</span>
+                    </div>
+
+                    <div class="control">
+                        <label for="refractiveIndex">Refractive Index (n<sub>2</sub>)</label>
+                        <input type="range" id="refractiveIndex" min="1.20" max="2.50" step="0.005" value="1.515">
+                        <span id="refractiveValue">1.515</span>
+                    </div>
+
+                    <div class="control">
+                        <label for="incidentAngle">Angle of Incidence (&theta;<sub>i</sub>)</label>
+                        <input type="range" id="incidentAngle" min="0" max="89" step="0.1" value="45">
+                        <span id="angleValue">45.0&deg;</span>
+                    </div>
+
+                    <div class="control">
+                        <label for="polarizationMode">Incident Polarization State</label>
+                        <select id="polarizationMode">
+                            <option value="p" selected>p-Polarized (TM, 0&deg;)</option>
+                            <option value="unpolarized">Unpolarized (50% p + 50% s)</option>
+                            <option value="s">s-Polarized (TE, 90&deg;)</option>
+                            <option value="custom">Custom Polarizer Angle (&phi;)</option>
+                        </select>
+                        <span id="polarizationNote">Pure parallel electric field</span>
+                    </div>
+
+                    <div class="control" id="polarizerAngleControl" hidden>
+                        <label for="polarizerAngle">Polarizer Angle (&phi; from p-axis)</label>
+                        <input type="range" id="polarizerAngle" min="0" max="90" step="1" value="45">
+                        <span id="polarizerAngleValue">45&deg;</span>
+                    </div>
+
+                    <div class="control">
+                        <label for="laserWavelength">Laser Wavelength (&lambda;)</label>
+                        <select id="laserWavelength">
+                            <option value="632.8" selected>632.8 nm (He-Ne Red)</option>
+                            <option value="532">532 nm (DPSS Green)</option>
+                            <option value="405">405 nm (Diode Violet)</option>
+                        </select>
+                        <span id="wavelengthNote">He-Ne Red Laser</span>
+                    </div>
+
+                    <div class="control">
+                        <label for="laserPower">Incident Laser Power (P<sub>0</sub>)</label>
+                        <input type="range" id="laserPower" min="1" max="20" step="0.5" value="10">
+                        <span id="powerValue">10.0 mW</span>
+                    </div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="button" onclick="runSimulation()">Run Simulation &amp; Record</button>
+                    <button type="button" class="btn-accent" onclick="snapToBrewster()">Set to Brewster's Angle (&theta;<sub>B</sub>)</button>
+                    <button type="button" class="reset" onclick="resetSimulation()">Reset</button>
+                </div>
+
+                <h3>3. Live &amp; Recorded Measurements</h3>
+                <div class="results">
+                    <div class="result-card">
+                        <span>Brewster's Angle (&theta;<sub>B</sub>)</span>
+                        <strong id="brewsterResult">--&deg;</strong>
+                    </div>
+                    <div class="result-card">
+                        <span>Angle of Refraction (&theta;<sub>t</sub>)</span>
+                        <strong id="refractionResult">--&deg;</strong>
+                    </div>
+                    <div class="result-card">
+                        <span>p-Reflectance (R<sub>p</sub>)</span>
+                        <strong id="rpResult">-- %</strong>
+                    </div>
+                    <div class="result-card">
+                        <span>s-Reflectance (R<sub>s</sub>)</span>
+                        <strong id="rsResult">-- %</strong>
+                    </div>
+                    <div class="result-card">
+                        <span>Reflected Power (P<sub>r</sub>)</span>
+                        <strong id="reflectedPowerResult">-- mW</strong>
+                    </div>
+                    <div class="result-card">
+                        <span>Reflected Polarization Purity</span>
+                        <strong id="dopResult">-- %</strong>
+                    </div>
+                </div>
+
+                <h3>Reflected Degree of Polarization Meter</h3>
+                <div class="chart">
+                    <div class="bar" id="polarizationBar"></div>
+                </div>
+                <p id="analysisText">Adjust sliders or click Run Simulation to record and analyze the beam.</p>
+            </div>
+
+            <div class="graph-toolbar">
+                <div class="graph-toolbar-left">
+                    <strong>Graph Display Mode:</strong>
+                    <div class="mode-switch" role="group" aria-label="Graph dimension mode">
+                        <button type="button" id="mode2DBtn" class="mode-btn active" onclick="setGraphMode('2d')">
+                            2D Graph
+                        </button>
+                        <button type="button" id="mode3DBtn" class="mode-btn" onclick="setGraphMode('3d')">
+                            3D Interactive
+                        </button>
+                    </div>
+                </div>
+                <button type="button" id="reset3DBtn" class="mode-reset-btn" onclick="reset3DAngle()" hidden>
+                    Reset 3D Angle
+                </button>
+            </div>
+
+            <h3>4. Fresnel Reflectance (R<sub>p</sub>, R<sub>s</sub>, R<sub>eff</sub>) vs Angle of Incidence</h3>
+            <p id="reflectanceGraphDesc">Shows how R<sub>p</sub> drops to 0% right at Brewster's angle (&theta;<sub>B</sub>), while R<sub>s</sub> rises monotonically.</p>
+            <div class="graph-container">
+                <canvas id="reflectanceGraph" width="800" height="430"></canvas>
+                <p class="graph-hint" id="reflectanceGraphHint">Hover over points to inspect exact Reflectance values.</p>
+            </div>
+
+            <h3>5. Degree of Polarization &amp; Reflected Power vs Angle of Incidence</h3>
+            <p id="polarizationGraphDesc">Shows how unpolarized reflected light reaches 100% linear s-polarization at &theta;<sub>B</sub>.</p>
+            <div class="graph-container">
+                <canvas id="polarizationGraph" width="800" height="430"></canvas>
+                <p class="graph-hint" id="polarizationGraphHint">Hover over points to inspect Degree of Polarization.</p>
+            </div>
+
+            <h3>6. Experimental Observation Table</h3>
+            <p>Each click on <strong>Run Simulation &amp; Record</strong> logs a new experimental reading below.</p>
+            <div class="table-wrapper">
+                <table id="observationTable">
+                    <thead>
+                        <tr>
+                            <th>S.No.</th>
+                            <th>Medium (n<sub>2</sub>)</th>
+                            <th>&theta;<sub>i</sub> (&deg;)</th>
+                            <th>&theta;<sub>t</sub> (&deg;)</th>
+                            <th>&theta;<sub>B</sub> (&deg;)</th>
+                            <th>R<sub>p</sub> (%)</th>
+                            <th>R<sub>s</sub> (%)</th>
+                            <th>P<sub>r</sub> (mW)</th>
+                            <th>DOP (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="observationBody"></tbody>
+                </table>
+            </div>
+
+            <button type="button" onclick="downloadCSV()">Download Results (CSV)</button>
+            <button type="button" class="reset" onclick="clearObservations()">Clear Observations</button>
+            <p id="downloadMessage" class="result"></p>
+        </section>
+
+        <section id="posttest">
+            <h2>Posttest</h2>
+            <p class="section-lead">
+                Verify what you learned from the simulation: <strong>12 questions</strong> per attempt.
+                A new set of questions loads automatically after every submission.
+            </p>
+
+            <div class="quiz-meta" id="posttestMeta"></div>
+            <div id="posttestResult" class="quiz-summary" aria-live="polite"></div>
+            <div id="posttestQuestions"></div>
+
+            <div class="quiz-actions">
+                <button type="button" onclick="checkQuiz('posttest')">Submit Posttest</button>
+                <button type="button" class="reset" onclick="renderQuiz('posttest')">Load New Questions</button>
+            </div>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <p class="section-lead">
+                Recommended optics textbooks, official Virtual Labs portal, and landmark research papers on Brewster's Angle.
+            </p>
+
+            <div class="ref-group">
+                <h3>Books &amp; Learning Portals</h3>
+                <div class="paper-grid">
+                    <div class="paper-card">
+                        <div>
+                            <h4>Optics (Chapter 4 &amp; Chapter 8: Fresnel Equations &amp; Polarization)</h4>
+                            <p class="paper-meta">Eugene Hecht &middot; 5th Edition, Pearson Education (ISBN 978-0133977226)</p>
+                        </div>
+                        <a class="paper-link" href="https://www.pearson.com" target="_blank" rel="noopener noreferrer">
+                            Pearson Catalog &#8599;
+                        </a>
+                    </div>
+
+                    <div class="paper-card">
+                        <div>
+                            <h4>Optics (Polarization by Reflection &amp; Brewster's Law)</h4>
+                            <p class="paper-meta">Ajoy Ghatak &middot; 7th Edition, McGraw Hill Education</p>
+                        </div>
+                    </div>
+
+                    <div class="paper-card">
+                        <div>
+                            <h4>Virtual Labs &mdash; Ministry of Education, Govt. of India</h4>
+                            <p class="paper-meta">National Mission on Education through ICT (NMEICT) Open Lab Platform</p>
+                        </div>
+                        <a class="paper-link" href="https://www.vlab.co.in" target="_blank" rel="noopener noreferrer">
+                            Visit vlab.co.in &#8599;
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ref-group">
+                <h3>Related Research Papers</h3>
+                <div class="paper-grid">
+                    <div class="paper-card">
+                        <div>
+                            <h4>1. On the laws which regulate the polarisation of light by reflexion from transparent bodies</h4>
+                            <p class="paper-meta">Sir David Brewster &middot; <em>Philosophical Transactions of the Royal Society</em> (1815)</p>
+                        </div>
+                        <a class="paper-link" href="https://doi.org/10.1098/rstl.1815.0010" target="_blank" rel="noopener noreferrer">
+                            DOI: 10.1098/rstl.1815.0010 &#8599;
+                        </a>
+                    </div>
+
+                    <div class="paper-card">
+                        <div>
+                            <h4>2. Theory of Reflection of Electromagnetic and Particle Waves</h4>
+                            <p class="paper-meta">J. Lekner &middot; <em>Springer Series on Atomic, Optical, and Plasma Physics</em> (1987)</p>
+                        </div>
+                        <a class="paper-link" href="https://doi.org/10.1007/978-94-015-7748-9" target="_blank" rel="noopener noreferrer">
+                            DOI: 10.1007/978-94-015-7748-9 &#8599;
+                        </a>
+                    </div>
+
+                    <div class="paper-card">
+                        <div>
+                            <h4>3. Brewster's angle for lossy and dispersive media</h4>
+                            <p class="paper-meta">A. Lakhtakia &middot; <em>Optik / American Journal of Physics</em> (1990)</p>
+                        </div>
+                        <a class="paper-link" href="https://doi.org/10.1119/1.16368" target="_blank" rel="noopener noreferrer">
+                            DOI: 10.1119/1.16368 &#8599;
+                        </a>
+                    </div>
+
+                    <div class="paper-card">
+                        <div>
+                            <h4>4. Physical explanation of Brewster's angle using oscillating dipoles</h4>
+                            <p class="paper-meta">W. T. Doyle &middot; <em>American Journal of Physics</em>, Vol. 53 (1985)</p>
+                        </div>
+                        <a class="paper-link" href="https://doi.org/10.1119/1.14201" target="_blank" rel="noopener noreferrer">
+                            DOI: 10.1119/1.14201 &#8599;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback</h2>
+            <p class="section-lead">Share your experience or suggestions about this virtual lab.</p>
+
+            <form id="feedbackForm">
+                <label for="studentName">Your Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name" required>
+
+                <label for="feedbackText">Your Feedback</label>
+                <textarea id="feedbackText" placeholder="Write your feedback..." required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="feedbackResult" class="result"></p>
+        </section>
+
+        <footer>
+            <p><strong>REC Banda Virtual Lab</strong> &middot; Brewster's Angle &amp; Laser Beam Experiment</p>
+            <p>Department of Information Technology &middot; Rajkiya Engineering College, Banda</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="./js/main.js?v=1"></script>
+</body>
+</html>

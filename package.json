@@ -1,0 +1,9 @@
+{
+  "name": "brewsters-angle-virtual-lab-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace launcher for Brewster's Angle and Laser Beam Virtual Laboratory",
+  "scripts": {
+    "start": "node Brewster-s_angle_and_laser_beam-main/server.js"
+  }
+}

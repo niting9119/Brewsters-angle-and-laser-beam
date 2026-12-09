@@ -1,0 +1,175 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "At Brewster's angle (theta_B), what is the angle between the reflected ray and the refracted ray?",
+      "answers": {
+        "a": "0 degrees",
+        "b": "45 degrees",
+        "c": "90 degrees",
+        "d": "180 degrees"
+      },
+      "explanations": {
+        "a": "The rays propagate in distinct directions.",
+        "b": "Incorrect angle.",
+        "c": "Correct! At theta_B, theta_B + theta_t = 90 degrees, so the reflected and refracted rays are perpendicular.",
+        "d": "They are orthogonal, not antiparallel."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "When an unpolarized laser beam is incident at Brewster's angle on glass, what is the polarization state of the reflected beam?",
+      "answers": {
+        "a": "Completely p-polarized",
+        "b": "Completely s-polarized (perpendicular to the plane of incidence)",
+        "c": "Completely unpolarized",
+        "d": "Circularly polarized"
+      },
+      "explanations": {
+        "a": "p-polarized reflectance drops to zero at Brewster's angle.",
+        "b": "Correct! Because Rp = 0 at theta_B, the reflected beam is 100% s-polarized.",
+        "c": "The reflected beam becomes completely plane-polarized.",
+        "d": "Reflection from a lossless dielectric at theta_B yields linear s-polarization."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If a pure p-polarized laser beam hits a glass plate at exact Brewster's angle, what happens to the reflected beam?",
+      "answers": {
+        "a": "It reaches maximum intensity",
+        "b": "Its intensity drops to zero (complete transmission)",
+        "c": "It splits into two s-polarized beams",
+        "d": "It undergoes total internal reflection"
+      },
+      "explanations": {
+        "a": "Reflectance Rp is minimum (zero), not maximum.",
+        "b": "Correct! At theta_B, Rp = 0 so 100% of p-polarized light is transmitted.",
+        "c": "No splitting occurs for an isotropic dielectric.",
+        "d": "TIR only happens from denser to rarer medium above critical angle."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For crown glass with refractive index n2 = 1.515 in air (n1 = 1.000), what is the approximate Brewster's angle?",
+      "answers": {
+        "a": "33.4 degrees",
+        "b": "45.0 degrees",
+        "c": "56.6 degrees",
+        "d": "72.5 degrees"
+      },
+      "explanations": {
+        "a": "33.4 degrees is 90 - 56.6 (the refracted angle theta_t).",
+        "b": "45 degrees corresponds to n2 = 1.000.",
+        "c": "Correct! arctan(1.515) = 56.57 degrees.",
+        "d": "72.5 degrees corresponds to a much higher refractive index (~3.17)."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Why does p-polarized light have zero reflection at Brewster's angle physically?",
+      "answers": {
+        "a": "Electric dipoles in the dielectric oscillate parallel to the reflected ray direction and cannot radiate along their axis",
+        "b": "The magnetic field cancels the refractive index",
+        "c": "Photons stop moving inside the dielectric",
+        "d": "The laser wavelength doubles at the boundary"
+      },
+      "explanations": {
+        "a": "Correct! An oscillating electric dipole radiates zero energy along its axis of oscillation.",
+        "b": "Refractive index remains unchanged.",
+        "c": "Photons propagate at c/n2 inside the medium.",
+        "d": "Frequency and vacuum wavelength do not double."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If the refractive index n2 of a dielectric plate increases from 1.333 (water) to 2.417 (diamond), what happens to Brewster's angle in air?",
+      "answers": {
+        "a": "It decreases",
+        "b": "It increases from 53.1 degrees to 67.5 degrees",
+        "c": "It stays fixed at 45 degrees",
+        "d": "It becomes 0 degrees"
+      },
+      "explanations": {
+        "a": "arctan(n2) is monotonically increasing with n2.",
+        "b": "Correct! Higher refractive index shifts Brewster's angle to larger values.",
+        "c": "Brewster's angle depends directly on n2/n1.",
+        "d": "0 degrees would require n2 = 0."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "In a He-Ne gas laser tube, why are the end windows tilted at Brewster's angle?",
+      "answers": {
+        "a": "To block all light inside the tube",
+        "b": "To minimize reflection losses for p-polarized light and produce a polarized laser beam",
+        "c": "To change red light into green light",
+        "d": "To increase s-polarized reflection losses inside the cavity"
+      },
+      "explanations": {
+        "a": "Laser cavities require low round-trip loss, not total blocking.",
+        "b": "Correct! Brewster windows pass p-polarized light with zero Fresnel reflection loss.",
+        "c": "Windows do not shift optical frequency.",
+        "d": "While s-polarization experiences loss, the primary purpose is lossless transmission of p-polarized laser oscillation."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "If Brewster's angle for an unknown glass in air is measured to be 58.0 degrees, what is its refractive index?",
+      "answers": {
+        "a": "1.20",
+        "b": "1.45",
+        "c": "1.60",
+        "d": "1.95"
+      },
+      "explanations": {
+        "a": "tan(50.2 deg) ~ 1.20.",
+        "b": "tan(55.4 deg) ~ 1.45.",
+        "c": "Correct! n2 = tan(58.0 deg) = 1.6003.",
+        "d": "tan(62.8 deg) ~ 1.95."
+      },
+      "correctAnswer": "c",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "How does s-polarized reflectance Rs behave as the angle of incidence increases from 0 to 89 degrees?",
+      "answers": {
+        "a": "It drops to zero at Brewster's angle just like Rp",
+        "b": "It increases monotonically toward 100% at grazing incidence",
+        "c": "It stays constant at 50%",
+        "d": "It becomes negative"
+      },
+      "explanations": {
+        "a": "Only Rp vanishes at Brewster's angle; Rs never drops to zero.",
+        "b": "Correct! Rs grows smoothly with angle of incidence toward 100% at 90 degrees.",
+        "c": "Reflectance varies strongly with angle.",
+        "d": "Intensity reflectance is always between 0 and 1."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "At Brewster's angle, what is the Degree of Polarization of reflected light when the incident beam is unpolarized?",
+      "answers": {
+        "a": "0%",
+        "b": "50%",
+        "c": "75%",
+        "d": "100%"
+      },
+      "explanations": {
+        "a": "0% occurs at normal incidence (0 degrees) and grazing incidence (90 degrees).",
+        "b": "Only half is not correct; Rp = 0 leaves pure s-polarization.",
+        "c": "Incomplete polarization occurs away from theta_B.",
+        "d": "Correct! Since Rp = 0 and Rs > 0, P = |Rs - Rp|/(Rs + Rp) = 100%."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    }
+  ]
+}

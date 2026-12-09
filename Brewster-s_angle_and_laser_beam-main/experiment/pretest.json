@@ -1,0 +1,175 @@
+{
+  "version": 2.0,
+  "questions": [
+    {
+      "question": "What is polarization of light?",
+      "answers": {
+        "a": "Bending of light around sharp edges",
+        "b": "Restricting electric field vibrations of a light wave to a single plane",
+        "c": "Splitting of white light into seven colors",
+        "d": "Increasing the speed of light in glass"
+      },
+      "explanations": {
+        "a": "Bending around edges is diffraction.",
+        "b": "Correct! Polarization describes the orientation of the transverse electric field oscillation.",
+        "c": "Splitting into colors is dispersion.",
+        "d": "Light slows down in glass relative to vacuum."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Which property of light proves that light waves are transverse in nature?",
+      "answers": {
+        "a": "Reflection",
+        "b": "Refraction",
+        "c": "Polarization",
+        "d": "Interference"
+      },
+      "explanations": {
+        "a": "Both longitudinal and transverse waves reflect.",
+        "b": "Both longitudinal and transverse waves refract.",
+        "c": "Correct! Only transverse waves can be polarized.",
+        "d": "Longitudinal waves also exhibit interference."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "According to Snell's law, when light travels from air (n1) into glass (n2), what is the relation between angles?",
+      "answers": {
+        "a": "n1 cos(theta_i) = n2 cos(theta_t)",
+        "b": "n1 sin(theta_i) = n2 sin(theta_t)",
+        "c": "n1 tan(theta_i) = n2 tan(theta_t)",
+        "d": "theta_i + theta_t = 180 degrees"
+      },
+      "explanations": {
+        "a": "Snell's law uses sine, not cosine.",
+        "b": "Correct! n1 sin(theta_i) = n2 sin(theta_t).",
+        "c": "Tangent appears in Brewster's law, not Snell's law.",
+        "d": "The angle sum is not 180 degrees."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In optics, what does 'p-polarized' (TM) light mean?",
+      "answers": {
+        "a": "Electric field oscillates parallel to the plane of incidence",
+        "b": "Electric field oscillates perpendicular to the plane of incidence",
+        "c": "Light has zero frequency",
+        "d": "Light travels only in a vacuum"
+      },
+      "explanations": {
+        "a": "Correct! 'p' stands for parallel to the plane of incidence.",
+        "b": "Perpendicular oscillation is s-polarized (TE) light.",
+        "c": "Frequency is never zero for propagating light.",
+        "d": "Polarization applies in dielectric media as well."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In optics, what does 's-polarized' (TE) light mean?",
+      "answers": {
+        "a": "Electric field oscillates parallel to the plane of incidence",
+        "b": "Electric field oscillates perpendicular (senkrecht) to the plane of incidence",
+        "c": "Light is completely unpolarized",
+        "d": "Light is absorbed by the mirror"
+      },
+      "explanations": {
+        "a": "Parallel oscillation is p-polarized light.",
+        "b": "Correct! 's' comes from the German 'senkrecht' meaning perpendicular to the plane of incidence.",
+        "c": "s-polarized light is linearly polarized.",
+        "d": "s-polarization refers to field orientation, not absorption."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is the formula for Brewster's angle (theta_B) for light incident from medium n1 onto medium n2?",
+      "answers": {
+        "a": "sin(theta_B) = n2 / n1",
+        "b": "cos(theta_B) = n1 / n2",
+        "c": "tan(theta_B) = n2 / n1",
+        "d": "tan(theta_B) = n1 / n2"
+      },
+      "explanations": {
+        "a": "sin(theta_c) = n2/n1 is for critical angle when n1 > n2.",
+        "b": "Incorrect relation.",
+        "c": "Correct! Brewster's law states tan(theta_B) = n2 / n1.",
+        "d": "The ratio is n2 / n1, not n1 / n2."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Why is a laser beam preferred over an ordinary incandescent lamp for a Brewster's angle experiment?",
+      "answers": {
+        "a": "A laser is highly collimated, monochromatic, and has high intensity",
+        "b": "A laser has zero wavelength",
+        "c": "An incandescent lamp cannot reflect off glass",
+        "d": "A laser is always unpolarized and polychromatic"
+      },
+      "explanations": {
+        "a": "Correct! Collimation and monochromaticity make angular measurements and reflection extinction crisp and accurate.",
+        "b": "Lasers have a well-defined finite wavelength (e.g. 632.8 nm).",
+        "c": "Ordinary light reflects, but lacks collimation and spectral purity.",
+        "d": "Lasers are monochromatic, not polychromatic."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At normal incidence (theta_i = 0 degrees), what happens to the angle of refraction?",
+      "answers": {
+        "a": "It equals 90 degrees",
+        "b": "It equals 0 degrees",
+        "c": "It equals Brewster's angle",
+        "d": "Total internal reflection occurs"
+      },
+      "explanations": {
+        "a": "90 degrees occurs only at grazing or critical angle.",
+        "b": "Correct! From Snell's law, sin(0) = 0 implies theta_t = 0 degrees.",
+        "c": "Brewster's angle is greater than 45 degrees for n2 > n1.",
+        "d": "Total internal reflection cannot occur at normal incidence."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What happens to the angle between the incident ray and the normal as a ray moves from air (n=1.0) into glass (n=1.5)?",
+      "answers": {
+        "a": "The refracted ray bends away from the normal",
+        "b": "The refracted ray bends toward the normal",
+        "c": "The ray stops at the surface",
+        "d": "The refractive index becomes zero"
+      },
+      "explanations": {
+        "a": "It bends away when entering a rarer medium.",
+        "b": "Correct! Entering an optically denser medium (n2 > n1) bends the ray toward the normal.",
+        "c": "Part of the ray transmits into the glass.",
+        "d": "Refractive index is a material property >= 1 for dielectrics."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "What is Malus's law for polarized light passing through an ideal analyzer rotated by angle phi?",
+      "answers": {
+        "a": "I = I0 * sin(phi)",
+        "b": "I = I0 * cos^2(phi)",
+        "c": "I = I0 * tan(phi)",
+        "d": "I = I0 / cos(phi)"
+      },
+      "explanations": {
+        "a": "Incorrect power and trig function.",
+        "b": "Correct! Transmitted intensity obeys I = I0 * cos^2(phi).",
+        "c": "Tangent is not used in Malus's law.",
+        "d": "Intensity cannot exceed I0."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
+    }
+  ]
+}
